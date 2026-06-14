@@ -1,0 +1,45 @@
+:root {
+  /* Premium Dark Theme */
+  --bg-main: #0B0E14; /* Deep rich dark */
+  --bg-sidebar: #131720;
+  
+  --bg-input: rgba(30, 35, 48, 0.6);
+  --bg-input-focus: rgba(40, 47, 64, 0.8);
+  
+  --bg-message-user: linear-gradient(135deg, #3b82f6, #2563eb);
+  --bg-message-sara: rgba(255, 255, 255, 0.03);
+  
+  --bg-hover: rgba(255, 255, 255, 0.06);
+  
+  --text-primary: #F3F4F6;
+  --text-secondary: #9CA3AF;
+  
+  --accent-color: #3b82f6;
+  --accent-hover: #60a5fa;
+  --accent-glow: rgba(59, 130, 246, 0.4);
+  
+  --border-color: rgba(255, 255, 255, 0.08);
+  
+  /* Status Colors */
+  --status-idle: #6b7280;
+  --status-sleeping: #8b5cf6;
+  --status-listening: #ef4444;
+  --status-thinking: #f59e0b;
+  --status-speaking: #10b981;
+
+  --font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-size-base: 15px;
+  
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-full: 9999px;
+  
+  --transition-fast: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  
+  --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  --shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, 0.3), 0 10px 10px -5px rgba(0, 0, 0, 0.2);
+  --shadow-glow: 0 0 15px var(--accent-glow);
+}

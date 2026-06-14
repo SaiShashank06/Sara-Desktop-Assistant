@@ -1,0 +1,26 @@
+{
+  "name": "sara",
+  "version": "1.0.0",
+  "description": "A modern dark theme Electron chat application.",
+  "main": "main/main.js",
+  "scripts": {
+    "cache-stt": "node scripts/cache-whisper-model.js",
+    "prestart": "npx @electron/rebuild",
+    "start": "electron ."
+  },
+  "keywords": [
+    "electron",
+    "chat"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@electron/rebuild": "^4.0.4",
+    "electron": "^42.4.0"
+  },
+  "dependencies": {
+    "adm-zip": "^0.5.17",
+    "@huggingface/transformers": "^4.2.0",
+    "@xenova/transformers": "^2.17.2"
+  }
+}
